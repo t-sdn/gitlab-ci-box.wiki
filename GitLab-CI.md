@@ -17,7 +17,7 @@ Edit /srv/gitlab-runner/config.toml like this:
   image = "tsdn/gitlab-ci-box"
   privileged = false
   volumes = ["/cache"]
-  allowed_images = ["tsdn/*]
+  allowed_images = ["tsdn/*"]
 ```
 
 ref: http://doc.gitlab.com/ci/docker/using_docker_images.html#how-to-enable-overwriting
